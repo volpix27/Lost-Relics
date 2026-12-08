@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "lostrelics",
+  "version": "${version}",
+  "name": "Lost Relics",
+  "description": "Discover ancient relics and craft mysterious artifacts.",
+  "authors": ["Lost Relics Team"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "it.lostrelics.LostRelics"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
